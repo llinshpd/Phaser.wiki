@@ -18,8 +18,7 @@
 
 >The alive property is useful for Groups that are children of other Groups and need to be included/excluded in checks like forEachAlive.
 
-Default Value:
-true
+>Default Value:true
 
 ####method
 
